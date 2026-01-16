@@ -1,0 +1,73 @@
+{
+  "name": "SiteSettings",
+  "type": "object",
+  "properties": {
+    "about_title": {
+      "type": "string",
+      "description": "About section title"
+    },
+    "about_description": {
+      "type": "string",
+      "description": "About description"
+    },
+    "vision_statement": {
+      "type": "string",
+      "description": "Vision statement"
+    },
+    "profile_photo": {
+      "type": "string",
+      "description": "Profile photo URL"
+    },
+    "hero_tagline": {
+      "type": "string",
+      "description": "Hero section tagline"
+    },
+    "hero_subtitle": {
+      "type": "string",
+      "description": "Hero section subtitle"
+    },
+    "contact_email": {
+      "type": "string",
+      "description": "Contact email"
+    },
+    "contact_phone": {
+      "type": "string",
+      "description": "Contact phone"
+    },
+    "social_instagram": {
+      "type": "string",
+      "description": "Instagram URL"
+    },
+    "social_linkedin": {
+      "type": "string",
+      "description": "LinkedIn URL"
+    },
+    "social_behance": {
+      "type": "string",
+      "description": "Behance URL"
+    },
+    "social_dribbble": {
+      "type": "string",
+      "description": "Dribbble URL"
+    }
+  },
+  "required": [],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {},
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

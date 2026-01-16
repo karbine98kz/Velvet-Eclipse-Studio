@@ -1,0 +1,68 @@
+{
+  "name": "Project",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Project title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Project description"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "web_design",
+        "graphic_design",
+        "branding",
+        "ui_ux"
+      ],
+      "description": "Project category"
+    },
+    "client_name": {
+      "type": "string",
+      "description": "Client name"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Project image URL"
+    },
+    "project_url": {
+      "type": "string",
+      "description": "Live project URL"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false,
+      "description": "Is this a featured project"
+    },
+    "order": {
+      "type": "number",
+      "default": 0,
+      "description": "Display order"
+    }
+  },
+  "required": [
+    "title",
+    "category"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {},
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

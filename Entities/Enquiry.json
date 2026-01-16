@@ -1,0 +1,70 @@
+{
+  "name": "Enquiry",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Client name"
+    },
+    "email": {
+      "type": "string",
+      "description": "Client email"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Client phone number"
+    },
+    "service_type": {
+      "type": "string",
+      "enum": [
+        "web_design",
+        "graphic_design",
+        "branding",
+        "ui_ux",
+        "other"
+      ],
+      "description": "Service interested in"
+    },
+    "budget_range": {
+      "type": "string",
+      "enum": [
+        "under_500",
+        "500_1000",
+        "1000_2500",
+        "2500_5000",
+        "above_5000"
+      ],
+      "description": "Budget range"
+    },
+    "message": {
+      "type": "string",
+      "description": "Project details"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "new",
+        "contacted",
+        "in_discussion",
+        "converted",
+        "closed"
+      ],
+      "default": "new",
+      "description": "Enquiry status"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Admin notes"
+    }
+  },
+  "required": [
+    "name",
+    "email",
+    "message"
+  ],
+  "rls": {
+    "create": {
+      "created_by": "{{user.email}}"
+    }
+  }
+}
